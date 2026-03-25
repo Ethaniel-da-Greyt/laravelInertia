@@ -68,3 +68,4 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 # laravel-inertia-react
 # laravel-inertia-react
 # laravel_inertia_react
+# laravel-inertia-react
